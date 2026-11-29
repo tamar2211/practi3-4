@@ -1,0 +1,13 @@
+# פרויקט 3 – הגשה
+
+## אפליקציית ToDo List
+אפליקציית Fullstack לניהול משימות: שרת Minimal API ב-.NET, קליינט ב-React ומסד נתונים MySQL.
+
+- **שרת (TodoApi)** – Minimal API ב-.NET עם Entity Framework ו-MySQL  
+  https://github.com/tamar2211/TodoApi
+- **קליינט (ToDoListReact)** – React עם axios  
+  https://github.com/tamar2211/ToDoListReact
+
+## שרת Node – render-services
+שרת Express שמחזיר את רשימת השירותים שלי ב-Render באמצעות Render API (בכתובת `/services`).  
+https://github.com/tamar2211/render-services
