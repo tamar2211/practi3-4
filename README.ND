@@ -1,13 +1,31 @@
-# פרויקט 3 – הגשה
+# פרויקטים 3 ו-4 – הגשה
 
-## אפליקציית ToDo List
-אפליקציית Fullstack לניהול משימות: שרת Minimal API ב-.NET, קליינט ב-React ומסד נתונים MySQL.
+## פרויקט 3 – ToDo List
+אפליקציית Fullstack לניהול משימות: שרת, קליינט ומסד נתונים MySQL.
 
-- **שרת (TodoApi)** – Minimal API ב-.NET עם Entity Framework ו-MySQL  
-  https://github.com/tamar2211/TodoApi
-- **קליינט (ToDoListReact)** – React עם axios  
-  https://github.com/tamar2211/ToDoListReact
+### שרת – TodoApi
+https://github.com/tamar2211/TodoApi
 
-## שרת Node – render-services
-שרת Express שמחזיר את רשימת השירותים שלי ב-Render באמצעות Render API (בכתובת `/services`).  
+- Minimal API ב-.NET, כל ה-routes בקובץ `Program.cs`
+- חיבור ל-MySQL עם Entity Framework (DB First, פקודת scaffold)
+- Routes:
+  - `GET /items` – שליפת כל המשימות
+  - `POST /items` – הוספת משימה
+  - `PUT /items/{id}` – עדכון משימה
+  - `DELETE /items/{id}` – מחיקת משימה
+- הגדרת CORS ו-Swagger
+
+### קליינט – ToDoListReact
+https://github.com/tamar2211/ToDoListReact
+
+- React עם axios
+- כתובת ה-API מוגדרת כ-default ב-axios
+- interceptor שתופס שגיאות ב-response ורושם ללוג
+
+## פרויקט 4 – העלאה לענן
+השרת והקליינט הועלו ל-Render.
+
+### שרת Node – render-services
 https://github.com/tamar2211/render-services
+
+שרת Express שמחזיר את רשימת השירותים שלי ב-Render באמצעות Render API, בכתובת `GET /services`.
